@@ -53,9 +53,48 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Post create app, Get list apps, Post create backend environment, Get list backend environments, Post create branch, Get list branches, Post create deployment, Post create domain association, Get list domain associations, Post create webhook, Get list webhooks, Delete app, Get app, Post update app, Delete backend environment, Get backend environment, Delete branch, Get branch, Post update branch, Delete domain association, Get domain association, Post update domain association, Delete job, Get job, Delete webhook, Get webhook, Post update webhook, Post generate access logs, Get artifact url, Get list artifacts, Get list jobs, Post start job, Get list tags for resource, Post tag resource, Post start deployment, Delete stop job, Delete untag resource |
+<details>
+<summary><b>Default</b> (37 operations)</summary>
+
+- Post Create App
+- Get List Apps
+- Post Create Backend Environment
+- Get List Backend Environments
+- Post Create Branch
+- Get List Branches
+- Post Create Deployment
+- Post Create Domain Association
+- Get List Domain Associations
+- Post Create WEBHOOK
+- Get List Webhooks
+- Delete App
+- Get App
+- Post Update App
+- Delete Backend Environment
+- Get Backend Environment
+- Delete Branch
+- Get Branch
+- Post Update Branch
+- Delete Domain Association
+- Get Domain Association
+- Post Update Domain Association
+- Delete Job
+- Get Job
+- Delete WEBHOOK
+- Get WEBHOOK
+- Post Update WEBHOOK
+- Post Generate Access Logs
+- Get Artifact URL
+- Get List Artifacts
+- Get List Jobs
+- Post Start Job
+- Get List Tags For Resource
+- Post Tag Resource
+- Post Start Deployment
+- Delete Stop Job
+- Delete Untag Resource
+
+</details>
 
 ---
 

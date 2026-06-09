@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class AmazonawsAmplify implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'amazonaws-amplify',
+		displayName: 'Amazonaws Amplify',
 		name: 'N8nDevAmazonawsAmplify',
 		icon: { light: 'file:./amazonaws-amplify.png', dark: 'file:./amazonaws-amplify.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'Amplify enables developers to develop and deploy cloud-powered mobile and web apps. The Amplify Console provides a continuous delivery and hosting service for web applications. For more information..',
-		defaults: { name: 'amazonaws-amplify' },
+		description: 'Amplify develops and deploys cloud-powered mobile and web apps. Amplify Console offers continuous delivery and hosting.',
+		defaults: { name: 'Amazonaws Amplify' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

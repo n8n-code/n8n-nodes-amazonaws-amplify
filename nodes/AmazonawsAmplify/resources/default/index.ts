@@ -351,9 +351,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Artifact Url",
-					"value": "Get Artifact Url",
-					"action": "Get Artifact Url",
+					"name": "Get Artifact URL",
+					"value": "Get Artifact URL",
+					"action": "Get Artifact URL",
 					"description": " Returns the artifact info that corresponds to an artifact id. ",
 					"routing": {
 						"request": {
@@ -621,7 +621,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Oauth Token",
+			"displayName": "OAuth Token",
 			"name": "oauthToken",
 			"type": "string",
 			"default": "",
@@ -1109,7 +1109,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -1247,7 +1247,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -1384,7 +1384,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -1894,7 +1894,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -2006,7 +2006,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -2111,7 +2111,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -2300,7 +2300,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -2412,7 +2412,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -2525,7 +2525,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -2637,7 +2637,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -2699,7 +2699,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -2761,7 +2761,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -3193,7 +3193,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Oauth Token",
+			"displayName": "OAuth Token",
 			"name": "oauthToken",
 			"type": "string",
 			"default": "",
@@ -3287,7 +3287,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID of an Amplify app. ",
@@ -3367,7 +3367,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique id for an Amplify app. ",
@@ -3447,7 +3447,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -3527,7 +3527,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -3607,7 +3607,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -4084,7 +4084,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique id for an Amplify app. ",
@@ -4164,7 +4164,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique id for an Amplify app. ",
@@ -4244,7 +4244,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -4424,7 +4424,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -4460,7 +4460,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "jobId",
 			"required": true,
 			"description": " The unique ID for the job. ",
@@ -4522,7 +4522,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -4558,7 +4558,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "jobId",
 			"required": true,
 			"description": " The unique ID for the job. ",
@@ -4620,7 +4620,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Webhook Id",
+			"displayName": "Webhook ID",
 			"name": "webhookId",
 			"required": true,
 			"description": " The unique ID for a webhook. ",
@@ -4682,7 +4682,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Webhook Id",
+			"displayName": "Webhook ID",
 			"name": "webhookId",
 			"required": true,
 			"description": " The unique ID for a webhook. ",
@@ -4744,7 +4744,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Webhook Id",
+			"displayName": "Webhook ID",
 			"name": "webhookId",
 			"required": true,
 			"description": " The unique ID for a webhook. ",
@@ -4856,7 +4856,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -4988,13 +4988,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Artifact Url"
+						"Get Artifact URL"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Artifact Id",
+			"displayName": "Artifact ID",
 			"name": "artifactId",
 			"required": true,
 			"description": " The unique ID for an artifact. ",
@@ -5006,7 +5006,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Artifact Url"
+						"Get Artifact URL"
 					]
 				}
 			}
@@ -5031,7 +5031,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Artifact Url"
+						"Get Artifact URL"
 					]
 				}
 			}
@@ -5056,7 +5056,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -5092,7 +5092,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "jobId",
 			"required": true,
 			"description": " The unique ID for a job. ",
@@ -5204,7 +5204,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -5334,7 +5334,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -5370,7 +5370,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "jobId",
 			"type": "string",
 			"default": "",
@@ -5464,7 +5464,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Commit Id",
+			"displayName": "Commit ID",
 			"name": "commitId",
 			"type": "string",
 			"default": "",
@@ -5733,7 +5733,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -5769,7 +5769,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "jobId",
 			"type": "string",
 			"default": "",
@@ -5794,7 +5794,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Source Url",
+			"displayName": "Source URL",
 			"name": "sourceUrl",
 			"type": "string",
 			"default": "",
@@ -5863,7 +5863,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": " The unique ID for an Amplify app. ",
@@ -5899,7 +5899,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "jobId",
 			"required": true,
 			"description": " The unique id for the job. ",

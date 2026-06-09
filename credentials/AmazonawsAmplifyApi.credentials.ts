@@ -8,7 +8,7 @@ import type {
 export class AmazonawsAmplifyApi implements ICredentialType {
 	name = 'N8nDevAmazonawsAmplifyApi';
 
-	displayName = 'amazonaws-amplify API';
+	displayName = 'Amazonaws Amplify API';
 
 	icon: Icon = { light: 'file:../nodes/AmazonawsAmplify/amazonaws-amplify.png', dark: 'file:../nodes/AmazonawsAmplify/amazonaws-amplify.dark.png' };
 
@@ -22,7 +22,7 @@ export class AmazonawsAmplifyApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'http://amplify.us-east-1.amazonaws.com',
-			description: 'The base URL of your amazonaws-amplify API server',
+			description: 'The base URL of your Amazonaws Amplify API server',
 		},
 		{
 			displayName: 'API Key',
